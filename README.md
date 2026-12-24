@@ -1,5 +1,3 @@
-# z-boson-cms-open-data
-Reconstructing the Z boson mass peak from CMS dimuon events
 Z boson from CMS Open Data
 
 Reconstructing the Z boson from pairs of muons recorded by the CMS experiment at the LHC in 2011.
